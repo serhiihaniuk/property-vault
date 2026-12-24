@@ -183,7 +183,7 @@ async function seedCredentialUser(
     emailVerified: false,
     name: input.name,
     role: input.role,
-  });
+  }, { method: 'test' });
 
   await context.internalAdapter.linkAccount({
     accountId: user.id,

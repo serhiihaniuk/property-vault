@@ -105,7 +105,7 @@ async function ensureLocalDevCredentialUser(
       emailVerified: true,
       name: LOCAL_DEV_CREDENTIAL_USER.name,
       role: LOCAL_DEV_CREDENTIAL_USER.role,
-    }));
+    }, { method: "admin" }));
 
   await db
     .update(authUsers)
